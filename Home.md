@@ -1,6 +1,6 @@
 Welcome to the test wiki!
 
-[Example](http://howpon.com)
+![](https://github.com/gcollectortest/test/blob/master/%E7%8C%AB.jpg)
 
 # 見出し１
 
